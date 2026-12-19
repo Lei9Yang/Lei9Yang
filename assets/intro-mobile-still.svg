@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="309" height="357" viewBox="0 0 309 357" font-size="16" role="img" aria-labelledby="title desc">
+<title id="title">LeiYang’s introduction</title>
+<desc id="desc">Hi, I’m LeiYang! I’m a CS grad student at South China Normal University. I also intern on NIO’s infrastructure team. I contribute to vLLM and SGLang. Lately, I’ve been testing KV cache policies for LLM inference. Let’s swap notes on AI infra!</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #22272f; }
+  .paper {fill:#edeff2}
+  .hello .paper,.typing .paper {fill:#ffedc8}
+  .hello text {font-weight:600; fill:#402914}
+  .hello .wave {font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-weight:400}
+  .coffee .paper {fill:#fff3dc}
+  .school {color:#336ac5} .work {color:#138376} .code {color:#8150b2}
+  .lab {color:#2288ae} .coffee {color:#ad6019}
+  .typing {opacity:0;color:#ad671d}
+  @media (prefers-color-scheme: dark) {
+    text {fill:#f0f3f7}
+    .paper {fill:#292f37}
+    .hello .paper,.typing .paper {fill:#553b1c}
+    .hello text,.coffee text {fill:#ffe5b0}
+    .coffee .paper {fill:#3b2c1d}
+    .typing {color:#ffd692}
+    .school {color:#88b9ff} .work {color:#63d4bc} .code {color:#bf9cff}
+    .lab {color:#6bd3f4} .coffee {color:#ffbf76}
+  }
+</style>
+<g aria-hidden="true" transform="translate(1 6) scale(.86)">
+  <circle cx="25" cy="25" r="24" fill="#ffedc8"/>
+  <g stroke="#653914" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M7.8 24 8.7 8.5q.3-2 2.4-.9l9 6.4q5.3-1.5 10 0l9-6.4q2.1-1.1 2.4.9l.8 15.3C49 39 32 43 25 43S1 39 7.8 24Z" fill="#ffb34e"/>
+    <path d="M11.4 19.1 11.9 12l5.6 4.1Zm27.2 0-.5-7.1-5.6 4.1Z" stroke="none" fill="#f38265"/>
+    <path d="m19 15 2 3m4-4v4m6-3-2 3" stroke="#d9791f" stroke-width="2.4"/>
+    <path d="M9.8 34c3-6.7 10.5-3 15.2-9.1 4.7 6.1 12.2 2.4 15.2 9.1C35.7 44.5 14.3 44.5 9.8 34" stroke="none" fill="#fff7e6"/>
+    <g class="blink" fill="#462914" stroke="none"><ellipse cx="17.4" cy="25" rx="2" ry="2.65"/><ellipse cx="32.6" cy="25" rx="2" ry="2.65"/></g>
+    <path d="M23.7 29h2.6L25 30.3z" fill="#653914"/><path d="M25 30.5q-2 4.8-5.1 1.4M25 30.5q2 4.8 5.1 1.4" fill="none" stroke-width="1.4"/>
+    <path d="M10 28.5h3m24 0h3" stroke="#f18361" stroke-width="2.7"/>
+    <path d="m12 32-8 .3m9 2.3-7 2m32-4.6 8 .3m-9 2.3 7 2" stroke-width="1.2"/>
+  </g>
+</g>
+<g class="hello" transform="translate(51 10)" style="--when:0s">
+  <g class="message"><rect class="paper" width="170" height="36" rx="16"/>
+    <path class="paper" d="M13 24Q7 36 -3 36Q7 37 21 35Z"/>
+    <text x="13" y="24" textLength="120.5" lengthAdjust="spacingAndGlyphs">Hi, I’m LeiYang!</text>
+    <text class="wave" x="139.5" y="23" font-size="15">👋</text>
+  </g>
+</g>
+<g class="school" transform="translate(6 57)" style="--when:1.26s">
+  <g class="message"><rect class="paper" width="275" height="57" rx="16"/>
+    <g transform="translate(13 9.0) scale(0.75)" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="m1.7 9 10.3-5 10.3 5L12 14z" fill="currentColor" fill-opacity=".18"/><path d="M5.5 11v5.4Q12 21 18.5 16.4V11M22 9v7"/><circle cx="22" cy="17" r=".85" fill="currentColor"/></g>
+    <text x="38" y="24" textLength="173.8" lengthAdjust="spacingAndGlyphs">I’m a CS grad student at</text>
+    <text x="38" y="45" textLength="224.0" lengthAdjust="spacingAndGlyphs">South China Normal University.</text>
+  </g>
+</g>
+<g class="work" transform="translate(6 121)" style="--when:2.65s">
+  <g class="message"><rect class="paper" width="202" height="57" rx="16"/>
+    <g transform="translate(13 9.0) scale(0.75)" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.6" width="18" height="7" rx="2.2" fill="currentColor" fill-opacity=".13"/><rect x="3" y="13.6" width="18" height="7" rx="2.2" fill="currentColor" fill-opacity=".13"/><path d="M6.4 7h.3M6.4 17h.3M15 7h2.4M15 17h2.4"/></g>
+    <text x="38" y="24" textLength="150.2" lengthAdjust="spacingAndGlyphs">I also intern on NIO’s</text>
+    <text x="38" y="45" textLength="138.5" lengthAdjust="spacingAndGlyphs">infrastructure team.</text>
+  </g>
+</g>
+<g class="code" transform="translate(6 185)" style="--when:3.99s">
+  <g class="message"><rect class="paper" width="190" height="57" rx="16"/>
+    <g transform="translate(13 9.0) scale(0.75)" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.6"/><circle cx="6" cy="19" r="2.6"/><circle cx="18" cy="5" r="2.6"/><path d="M6 8v8M18 8c0 5-12 2-12 8"/></g>
+    <text x="38" y="24" textLength="97.8" lengthAdjust="spacingAndGlyphs">I contribute to</text>
+    <text x="38" y="45" textLength="139.0" lengthAdjust="spacingAndGlyphs">vLLM and SGLang.</text>
+  </g>
+</g>
+<g class="lab" transform="translate(6 249)" style="--when:5.12s">
+  <g class="message"><rect class="paper" width="294" height="57" rx="16"/>
+    <g transform="translate(13 9.0) scale(0.75)" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3h7M10 3v6.4L4.2 18a2 2 0 0 0 1.7 3h12.2a2 2 0 0 0 1.7-3L14 9.4V3"/><path d="M7 14q2-1.3 5 0t5 0l3 5-1.6 2H5.6L4 19z" fill="currentColor" fill-opacity=".22" stroke="none"/><path d="M7 14q2-1.3 5 0t5 0M10 17h.1"/></g>
+    <text x="38" y="24" textLength="243.0" lengthAdjust="spacingAndGlyphs">Lately, I’ve been testing KV cache</text>
+    <text x="38" y="45" textLength="187.8" lengthAdjust="spacingAndGlyphs">policies for LLM inference.</text>
+  </g>
+</g>
+<g class="coffee" transform="translate(6 313)" style="--when:6.4s">
+  <g class="message"><rect class="paper" width="254" height="36" rx="16"/>
+    <g transform="translate(13 9.0) scale(0.75)" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h14v5.6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z" fill="currentColor" fill-opacity=".14"/><path d="M17 10h2a3 3 0 0 1 0 6h-2M7 2c-2 1.9 1.5 2.2 0 4m5-4c-2 1.9 1.5 2.2 0 4"/></g>
+    <text x="38" y="24" textLength="202.5" lengthAdjust="spacingAndGlyphs">Let’s swap notes on AI infra!</text>
+  </g>
+</g>
+</svg>
